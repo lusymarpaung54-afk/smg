@@ -1,0 +1,6 @@
+{
+  "name": "Indonesia Mountain Adventure 3D",
+  "description": "Game simulasi mendaki 10 gunung Indonesia 3D open world dengan grafis realistis, cuaca dinamis, siklus waktu, sistem survival, dan camping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
